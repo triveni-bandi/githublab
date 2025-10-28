@@ -1,0 +1,105 @@
+public class MatrixAddition{
+public static void main(String[]args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the order of Square Matrix:");
+int n = sc.next Int();
+int[][]matrix1=new int[n][n];
+int[][]matrix2=new int[n][n];
+int[][]sum=new[n][n];
+
+System.out.println("Enter elements of matrix1:");
+for(int i=0;i<n;i++)
+{
+for(int j=0;j<n;j++)
+{
+matrix1[i][j]=sc.next int();
+}
+}
+System.out.println("Enter the elements of matrix2:");
+for(int i=0;i<n;i++)
+{
+for(int j=0;j<n;j++)
+{
+matrix2[i][j]=sc.next int();
+}
+}
+for (int i=0;i<n;i++)
+{
+for(j=0;j<n;j++)
+{
+sum[i][j]=matrix1[i][j]+matrix2[i][j];
+}
+}
+System.out.println("Resultant matrix(matrix1+matrix2));
+for(int i=0;i<n;i++)
+{
+for(int j=0;j<n;j++)
+{
+System.out.println(sum[i][j]+"\t|);
+}
+System.out.println();
+}
+sc.close();
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
